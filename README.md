@@ -147,8 +147,8 @@ The following are manual test cases. Run each case in the relevant program to ve
 
 Update the placeholders below with your own GitHub and contact details before submitting.
 
-- **Git Username:** `YOUR_GITHUB_USERNAME`
-- **Email:** `YOUR_EMAIL_ADDRESS`
+- **Git Username:** `M-AnasShahzad`
+- **Email:** `anasshahzad590@gmail.com`
 
 ---
 
